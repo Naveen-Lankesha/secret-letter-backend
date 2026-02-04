@@ -27,6 +27,7 @@ router.post(
         "ravenclaw",
         "hufflepuff",
         "magic",
+        "love",
         "dark",
       ]),
   ],

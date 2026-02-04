@@ -61,6 +61,7 @@ const secretSchema = new Schema<ISecret>({
       "ravenclaw",
       "hufflepuff",
       "magic",
+      "love",
       "dark",
     ],
     default: "magic",
