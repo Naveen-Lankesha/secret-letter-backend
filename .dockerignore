@@ -1,0 +1,22 @@
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# build output from local machine
+dist
+
+# VCS + editor
+.git
+.gitignore
+.vscode
+
+# env files
+.env
+
+# Docker artifacts
+Dockerfile
+.dockerignore
+
+# docs
+README.md

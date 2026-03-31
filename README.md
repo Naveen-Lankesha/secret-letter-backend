@@ -10,11 +10,11 @@ npm install
 
 ## Configuration
 
-The `.env` file is already configured with your MongoDB Atlas connection. Here are the settings:
+Create a `.env` file (or use your existing one) with your MongoDB Atlas connection. Example:
 
 ```env
 PORT=5000
-MONGODB_URI=mongodb+srv://lankeshaghn_db_user:JtgzofYw66IcK6Vz@cluster0.omjtwju.mongodb.net/secret-letter?retryWrites=true&w=majority&appName=Cluster0
+MONGODB_URI=<your-mongodb-atlas-connection-string>
 JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
 ENCRYPTION_KEY=your-32-char-encryption-key-here-change-this
 ```
@@ -41,6 +41,24 @@ npm start
 ```
 
 The server will start on `http://localhost:5000`
+
+## Docker (distroless)
+
+Build:
+
+```bash
+docker build -t secret-letter-backend:distroless .
+```
+
+Run (loads your Atlas settings from `.env`):
+
+```bash
+docker run --rm \
+	--env-file .env \
+	-p 5000:5000 \
+	--name secret-letter-backend \
+	secret-letter-backend:distroless
+```
 
 ## API Testing
 
